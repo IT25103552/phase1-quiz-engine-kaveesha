@@ -1,16 +1,109 @@
-# React + Vite
+# QUIZ/ROOM – Interactive Quiz Engine
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+An interactive, web-based quiz application developed using React for the Phase 1 Capstone Project.
 
-Currently, two official plugins are available:
+QUIZ/ROOM allows candidates to take timed quizzes, select answers, track their progress, and review their results.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
 
-## React Compiler
+- Candidate registration with name and email validation.
+- Quiz category and difficulty selection.
+- Dynamic questions using the Open Trivia Database API.
+- Offline fallback questions when the API is unavailable.
+- One-question-at-a-time quiz interface.
+- Previous and Next question navigation.
+- Answer selection and progress tracking.
+- Countdown timer with automatic submission.
+- Automatic score and percentage calculation.
+- Pass/fail evaluation (50% pass mark).
+- Detailed answer review with explanations.
+- Retake quiz functionality.
+- Responsive and user-friendly interface.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Technologies Used
 
-## Expanding the ESLint configuration
+- React
+- JavaScript
+- Vite
+- React Router DOM
+- React Hooks
+- HTML5
+- CSS3
+- Open Trivia Database API
+- Git and GitHub
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Installation and Setup
+
+### Prerequisites
+
+- Node.js
+- npm
+- Git
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/IT25103552/phase1-quiz-engine-kaveesha.git
+```
+
+### 2. Navigate to the project directory
+
+```bash
+cd phase1-quiz-engine-kaveesha
+```
+
+### 3. Install dependencies
+
+```bash
+npm install
+```
+
+### 4. Start the development server
+
+```bash
+npm run dev
+```
+
+Open the local URL displayed in your terminal.
+
+## Available Commands
+
+| Command | Description |
+|---|---|
+| `npm run dev` | Start development server |
+| `npm run build` | Build production version |
+| `npm run lint` | Run ESLint checks |
+| `npm run preview` | Preview production build |
+
+## Project Structure
+
+```text
+src/
+├── components/
+├── context/
+├── data/
+├── hooks/
+├── layouts/
+├── pages/
+└── utils/
+```
+
+## Application Routes
+
+| Route | Description |
+|---|---|
+| `/` | Candidate onboarding |
+| `/quiz` | Quiz interface |
+| `/results` | Quiz results |
+| `/review/:questionId` | Detailed question review |
+
+## GitHub Repository
+
+https://github.com/IT25103552/phase1-quiz-engine-kaveesha
+
+## Project Information
+
+**Project:** Phase 1 Capstone – Interactive Quiz Engine  
+**Application Name:** QUIZ/ROOM  
+**Developer:** Kaveesha Siriwardhana  
+**Student ID:** IT25103552
