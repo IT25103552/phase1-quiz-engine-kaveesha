@@ -107,3 +107,17 @@ https://github.com/IT25103552/phase1-quiz-engine-kaveesha
 **Application Name:** QUIZ/ROOM  
 **Developer:** Kaveesha Siriwardhana  
 **Student ID:** IT25103552
+
+## Application Screenshots
+
+### Home Page
+![QUIZ/ROOM Home Page](screenshots/home.png)
+
+### Quiz Page
+![QUIZ/ROOM Quiz Page](screenshots/quiz.png)
+
+### Results Page
+![QUIZ/ROOM Results Page](screenshots/results.png)
+
+### Question Review Page
+![QUIZ/ROOM Question Review Page](screenshots/review.png)
