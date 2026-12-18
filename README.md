@@ -43,7 +43,7 @@ QUIZ/ROOM allows candidates to take timed quizzes, select answers, track their p
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/IT25103552/phase1-quiz-engine-kaveesha.git
+git clone https://github.com/kaveesha-siriwardhana/phase1-quiz-engine-kaveesha.git
 ```
 
 ### 2. Navigate to the project directory
@@ -99,7 +99,7 @@ src/
 
 ## GitHub Repository
 
-https://github.com/IT25103552/phase1-quiz-engine-kaveesha
+https://github.com/kaveesha-siriwardhana/phase1-quiz-engine-kaveesha
 
 ## Project Information
 
